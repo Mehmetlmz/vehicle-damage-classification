@@ -1,0 +1,127 @@
+{
+  "HOG+RF": {
+    "val_macro_f1": 0.476984126984127,
+    "test": {
+      "Çizik": {
+        "precision": 0.47619047619047616,
+        "recall": 0.4,
+        "f1-score": 0.43478260869565216,
+        "support": 25.0
+      },
+      "Göçük": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5769230769230769,
+        "f1-score": 0.5084745762711864,
+        "support": 26.0
+      },
+      "Görünür yırtık / delinme": {
+        "precision": 0.5925925925925926,
+        "recall": 0.5333333333333333,
+        "f1-score": 0.5614035087719298,
+        "support": 30.0
+      },
+      "accuracy": 0.5061728395061729,
+      "macro avg": {
+        "precision": 0.5077761744428411,
+        "recall": 0.5034188034188034,
+        "f1-score": 0.5015535645795894,
+        "support": 81.0
+      },
+      "weighted avg": {
+        "precision": 0.5123545864286605,
+        "recall": 0.5061728395061729,
+        "f1-score": 0.5053334501679018,
+        "support": 81.0
+      }
+    },
+    "matrix": [
+      [
+        10,
+        10,
+        5
+      ],
+      [
+        5,
+        15,
+        6
+      ],
+      [
+        6,
+        8,
+        16
+      ]
+    ]
+  },
+  "MobileNetV3": {
+    "val_macro_f1": 0.6782931354359926,
+    "test": {
+      "Çizik": {
+        "precision": 0.6470588235294118,
+        "recall": 0.44,
+        "f1-score": 0.5238095238095238,
+        "support": 25.0
+      },
+      "Göçük": {
+        "precision": 0.6363636363636364,
+        "recall": 0.8076923076923077,
+        "f1-score": 0.711864406779661,
+        "support": 26.0
+      },
+      "Görünür yırtık / delinme": {
+        "precision": 0.7419354838709677,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7540983606557377,
+        "support": 30.0
+      },
+      "accuracy": 0.6790123456790124,
+      "macro avg": {
+        "precision": 0.6751193145880053,
+        "recall": 0.6714529914529915,
+        "f1-score": 0.6632574304149742,
+        "support": 81.0
+      },
+      "weighted avg": {
+        "precision": 0.6787653043187515,
+        "recall": 0.6790123456790124,
+        "f1-score": 0.66946498137261,
+        "support": 81.0
+      }
+    },
+    "matrix": [
+      [
+        11,
+        8,
+        6
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        3,
+        4,
+        23
+      ]
+    ]
+  },
+  "paired_group_bootstrap": {
+    "repeats": 1451,
+    "delta_MobileNet_minus_RF_95": [
+      0.022472055829613966,
+      0.2846212402215785
+    ]
+  },
+  "runtime": {
+    "device": "cpu",
+    "torch": "2.6.0+cpu",
+    "torchvision": "0.21.0+cpu",
+    "python": "3.12.16",
+    "seed": 42,
+    "input": 160,
+    "epochs": 6,
+    "RF_depth": null,
+    "RF_min_leaf": 1,
+    "mobile_best_epoch": 6
+  }
+}

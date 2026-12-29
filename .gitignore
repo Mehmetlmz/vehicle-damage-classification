@@ -1,0 +1,24 @@
+# Private source material, trained artifacts, and local experiments
+data/
+pilot/
+out/
+final_run/
+sonuc/
+yerel_dogrulama/
+*_LOCAL_ONLY*
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.zip
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
